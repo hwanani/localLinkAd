@@ -1,3 +1,4 @@
 spring:
-  application:
-    name: localLinkAd
+  autoconfigure:
+    exclude:
+      - org.springframework.boot.autoconfigure.jdbc.DataSourceAutoConfiguration
